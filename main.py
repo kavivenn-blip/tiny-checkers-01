@@ -1,3 +1,4 @@
+# tiny checkers engine v1: deterministic alpha-beta + transposition table + capture quiescence, fixed 20000-node budget per move
 import json as J,os,sys,urllib.request as R
 U=os.environ.get("MAKEFUN_ENV_URL") or sys.exit(1)
 N=20000
